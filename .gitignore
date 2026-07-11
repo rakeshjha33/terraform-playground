@@ -1,0 +1,29 @@
+# Local .terraform directory (contains downloaded provider plugins and modules)
+.terraform/
+
+# Lock files containing provider hashes
+# Un-comment the line below if you want to lock provider versions across teams (recommended for team setups)
+# !.terraform.lock.hcl
+
+# Terraform state files (Contains sensitive, raw infrastructure data and secrets)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform variable files (Where you store secret credentials/inputs)
+*.tfvars
+*.tfvars.json
+
+# Override files (local developer tweaks)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
